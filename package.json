@@ -1,0 +1,14 @@
+{
+  "name": "pretext-time-typography",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@chenglou/pretext": "latest",
+    "vite": "^4.5.14"
+  },
+  "devDependencies": {}
+}
